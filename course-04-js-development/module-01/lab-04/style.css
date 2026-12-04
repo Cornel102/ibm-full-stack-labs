@@ -1,0 +1,187 @@
+/* General Page Styling */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #faf8f5;
+  color: #1c1c1c;
+  line-height: 1.6;
+  max-width: 650px;
+  margin: 40px auto;
+  padding: 40px 50px;
+  border: 1px solid #e6dfd5;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);
+  border-radius: 4px;
+}
+
+/* Headings */
+h1 {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 2rem;
+  font-weight: 700;
+  text-align: center;
+  color: #111111;
+  letter-spacing: 0.3px;
+  margin-bottom: 8px;
+}
+
+h2 {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 1.35rem;
+  font-weight: 600;
+  text-align: center;
+  color: #8c6d46;
+  margin-bottom: 25px;
+  letter-spacing: 0.3px;
+}
+
+/* Hide unnecessary <br> tags so spacing is cleanly controlled by CSS */
+br {
+  display: none;
+}
+
+/* Form Labels */
+label {
+  display: block;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 0.78rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #4a4a4a;
+  margin-top: 18px;
+  margin-bottom: 6px;
+}
+
+/* Inputs, Select Dropdown & Textareas */
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px 14px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 0.95rem;
+  color: #1c1c1c;
+  background-color: #fcfbf9;
+  border: 1px solid #d8d0c5;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+}
+
+input::placeholder,
+textarea::placeholder {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: #a39e96;
+  font-weight: 400;
+}
+
+/* Focus State with Gold Accent */
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #b08d57;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(176, 141, 87, 0.12);
+}
+
+textarea {
+  resize: vertical;
+  min-height: 90px;
+}
+
+/* Submit Button */
+button#submitBtn {
+  width: 100%;
+  margin-top: 28px;
+  padding: 15px;
+  background-color: #141414;
+  color: #d4af37;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1.8px;
+  border: 1px solid #141414;
+  border-radius: 2px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button#submitBtn:hover {
+  background-color: #b08d57;
+  border-color: #b08d57;
+  color: #ffffff;
+}
+
+button#submitBtn:active {
+  transform: translateY(1px);
+}
+
+/* Divider Line */
+hr {
+  border: none;
+  border-top: 1px solid #e6dfd5;
+  margin: 35px 0;
+}
+
+/* Submitted User Information Card */
+#userInfo {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background-color: #faf8f5;
+  border-left: 3px solid #b08d57;
+  padding: 25px 30px;
+  border-radius: 2px;
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+#userInfo h2 {
+  text-align: left;
+  margin-bottom: 15px;
+  color: #141414;
+}
+
+#userInfo p {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-size: 0.92rem;
+  color: #555555;
+  padding: 6px 0;
+  border-bottom: 1px solid #ece6dd;
+}
+
+#userInfo p:last-child {
+  border-bottom: none;
+}
+
+#userInfo span {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-weight: 600;
+  color: #141414;
+}
+
+/* Smooth fade-in when results appear */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design for Mobile */
+@media (max-width: 600px) {
+  body {
+    margin: 15px;
+    padding: 25px 20px;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+}
