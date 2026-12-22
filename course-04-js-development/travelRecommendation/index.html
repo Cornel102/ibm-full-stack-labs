@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TravelBloom — Travel Recommendation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav aria-label="Primary Navigation">
+    <div class="brand">TravelBloom</div>
+    <div class="nav-links">
+      <a href="#home" id="navHome">Home</a>
+      <a href="#about" id="navAbout">About Us</a>
+      <a href="#contact" id="navContact">Contact Us</a>
+    </div>
+    <div class="search-box">
+      <input type="text" id="searchInput" placeholder="Enter destination or keyword" />
+      <button type="button" id="searchBtn">Search</button>
+      <button type="button" id="resetBtn">Clear</button>
+    </div>
+  </nav>
+
+  <main>
+    <section id="home" class="hero">
+      <h1>Explore Destinations</h1>
+      <p>Discover curated beaches, temples, and countries tailored to your next trip.</p>
+    </section>
+
+    <div id="results" aria-live="polite"></div>
+
+    <section id="about" class="panel">
+      <h2>About Us</h2>
+      <p>
+        TravelBloom helps travelers explore beaches, temples, and countries with clear
+        recommendations. Team guidance: verify destination names, keep image URLs working,
+        and test search results before every commit.
+      </p>
+
+      <div class="team-grid">
+        <div class="team-card">
+          <h3>Nkwocha Cornelius</h3>
+          <p>Owns product direction, final review, and release checks.</p>
+          <span class="role">CEO</span>
+        </div>
+        <div class="team-card">
+          <h3>Celina Thomas</h3>
+          <p>Maintains JSON entries, keyword matching, and layout quality.</p>
+          <span class="role">Team Lead</span>
+        </div>
+        <div class="team-card">
+          <h3>David Obi</h3>
+          <p>Handles user feedback, partner notes, and deployment readiness.</p>
+          <span class="role">Delivery Head</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="panel">
+      <h2>Contact Us</h2>
+      <p>Reach out at corneliusnkwocha5@gmail.com for itinerary questions.</p>
+      <form id="contactForm">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="travel_recommendation.js"></script>
+</body>
+</html>
